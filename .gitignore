@@ -1,0 +1,32 @@
+# Build and release archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Environment, secrets, and local configs
+.env
+.env.*
+wp-config.php
+
+# Logs
+*.log
+debug.log
+
+# Dependencies
+node_modules/
+vendor/
